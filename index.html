@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Nobody Club, pick a door</title>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 454 426'%3E%3Cpath fill='%23141414' d='M0 0H127L322 209.6V0H454V426H339L124 170V426H0Z'/%3E%3Cpath fill='%23F5B700' d='M343 69 454 1V346H343Z'/%3E%3Cpath fill='%23FAE8B8' d='M360 82 429 47V346H360Z'/%3E%3Cpath fill='%23F5B700' d='M343 346H433L339 426 302 381Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.gstatic.com/s/archivo/v25/k3kQo8UDI-1M0wlSfdnoLg.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;font-style:normal;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(https://fonts.gstatic.com/s/archivo/v25/k3kQo8UDI-1M0wlSfdnoLg.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Atkinson Hyperlegible Next';font-style:normal;font-weight:400 700;font-display:swap;src:url(https://fonts.gstatic.com/s/atkinsonhyperlegiblenext/v7/NaPNcYPdHfdVxJw0IfIP0lvYFqijb-UxCtm5_wdGseiJn3o.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--stage:#fff;--ink:#141414;--frame:#f5b700;--glow:#fae8b8;--eo:cubic-bezier(.23,1,.32,1);--pad:clamp(20px,4.5vw,64px);--fd:Archivo,'Arial Narrow',Arial,sans-serif;--ft:'Atkinson Hyperlegible Next',system-ui,'Segoe UI',Roboto,sans-serif}
+*,::before,::after{box-sizing:border-box}
+html{color-scheme:light;-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:rgb(245 183 0/.35)}
+a,input,label{touch-action:manipulation}
+body{margin:0;background:var(--stage);color:var(--ink);font:400 1.0625rem/1.55 var(--ft)}
+h1,h2,p,ul,figure,fieldset,legend{margin:0;padding:0;border:0}
+ul{list-style:none}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:.2em}
+svg{display:block}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:8px;top:-80px;z-index:5;padding:12px 16px;background:var(--ink);color:var(--stage);font-weight:700}
+.skip:focus{top:8px}
+.top{display:flex;align-items:center;height:64px;padding:0 var(--pad);box-shadow:0 1px 0 rgb(20 20 20/.14)}
+.logo{display:flex;align-items:center;gap:10px;min-height:48px;text-decoration:none}
+.mk{width:44px;height:41px;flex:none}
+.wm{display:grid;font:900 13px/.92 var(--fd);font-stretch:125%;text-transform:uppercase;letter-spacing:.01em}
+main{padding:clamp(28px,4vw,56px) var(--pad) clamp(56px,7vw,96px)}
+h1{font:800 clamp(2.5rem,1.6rem + 3.6vw,4.5rem)/1 var(--fd);letter-spacing:-.03em}
+h2{font:800 clamp(1.75rem,1.4rem + 1.4vw,2.5rem)/1.05 var(--fd);letter-spacing:-.02em}
+.lede{max-width:52ch;margin-top:14px;font-size:1.1875rem}
+.note{max-width:60ch;margin-top:8px;color:rgb(20 20 20/.72)}
+.ph{padding:0 .14em;border-radius:2px;background:rgb(20 20 20/.08)}
+
+/* The five doors: each tile is painted in its own theme */
+.tiles{display:grid;gap:14px;margin-top:32px}
+.tiles li{display:grid;gap:10px;align-content:start}
+.tile{position:relative;display:grid;align-content:space-between;gap:28px;min-height:176px;padding:18px;overflow:hidden;text-decoration:none;transition:transform 140ms var(--eo)}
+.tile:active{transform:scale(.98)}
+.tile b{position:relative;font-family:var(--fd);line-height:.95}
+.tile span{position:relative;font-weight:700}
+.look{max-width:36ch;font-size:.9375rem;color:rgb(20 20 20/.72)}
+@media (min-width:960px){.tiles{grid-template-columns:repeat(5,minmax(0,1fr))}.tile{aspect-ratio:4/5;min-height:0}}
+@media (prefers-reduced-motion:reduce){.tile:active{transform:none}}
+.p-open-door{border-radius:4px;box-shadow:inset 0 0 0 2px var(--ink)}
+.p-open-door b{justify-self:start;font-size:2.25rem;font-weight:700;letter-spacing:-.02em;box-shadow:inset 0 -.32em 0 var(--frame)}
+.p-after-hours{border-radius:3px;background:var(--ink);color:var(--stage)}
+.p-after-hours b{font-size:3rem;font-weight:800;font-stretch:62%;text-transform:uppercase;line-height:.88}
+.p-after-hours span{justify-self:start;padding:6px 10px;border-radius:3px;background:var(--frame);color:var(--ink)}
+.p-cut-out{box-shadow:inset 0 0 0 2px var(--ink)}
+.p-cut-out::before{content:"";position:absolute;inset:12px 22% 46% 10px;background:var(--frame);transform:rotate(-3deg)}
+.p-cut-out::after{content:"";position:absolute;inset:58% 10px 14px 36%;background:var(--ink);transform:rotate(2.5deg)}
+.p-cut-out b{padding:8px 6px;font-size:3rem;font-weight:900;font-stretch:62%;text-transform:uppercase;line-height:.86}
+.p-cut-out span{justify-self:end;z-index:1;padding:4px 8px;color:var(--stage)}
+.p-frame-yellow{background:var(--frame)}
+.p-frame-yellow b{font-size:1.75rem;font-weight:900;font-stretch:125%;text-transform:uppercase;line-height:.92}
+.p-frame-yellow span{margin:0 -18px -18px;padding:14px 46px 16px 18px;background:var(--ink);color:var(--stage);clip-path:polygon(0 0,100% 0,calc(100% - 22px) 50%,100% 100%,0 100%)}
+.p-somebody{box-shadow:inset 0 2px 0 var(--ink)}
+.p-somebody b{font-size:2.75rem;font-weight:600;font-stretch:87%;letter-spacing:-.035em}
+.p-somebody b i{display:inline-block;margin-left:.2em;padding:.32em .5em;background:var(--frame);font:700 .875rem/1 var(--ft);letter-spacing:0;vertical-align:middle}
+
+/* Compare: five live pages side by side */
+.cmp{margin-top:clamp(56px,7vw,96px)}
+.view{display:flex;flex-wrap:wrap;gap:8px 12px;margin-top:16px}
+.view legend{width:100%;margin-bottom:8px;font-weight:700}
+.view label{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 16px 0 12px;border-radius:4px;box-shadow:inset 0 0 0 2px rgb(20 20 20/.3);font-weight:700;cursor:pointer}
+.view label:has(:checked){box-shadow:inset 0 0 0 2px var(--ink);background:var(--glow)}
+.view input{width:20px;height:20px;margin:0;accent-color:var(--ink)}
+.view label:has(:focus-visible){outline:3px solid var(--ink);outline-offset:3px}
+.view input:focus-visible{outline:0}
+@media (hover:hover) and (pointer:fine){.tile:hover b,.tile:hover span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.16em}.view label:not(:has(:checked)):hover{box-shadow:inset 0 0 0 2px var(--ink)}}
+.hint{margin-top:10px;font-size:.9375rem;color:rgb(20 20 20/.72)}
+.frames{margin-top:20px}
+.phones{display:flex;gap:24px;margin:0 calc(var(--pad)*-1);padding:4px var(--pad) 20px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity}
+.phones figure{flex:none;scroll-snap-align:start}
+.phones iframe{display:block;width:390px;height:844px;border:0;border-radius:6px;box-shadow:0 0 0 2px var(--ink)}
+.frames figcaption{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:10px}
+.frames figcaption a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.desks{--s:.5;display:grid;gap:40px}
+.desk{width:calc(1440px * var(--s));height:calc(900px * var(--s));overflow:hidden;border-radius:6px;box-shadow:0 0 0 2px var(--ink)}
+.desk iframe{display:block;width:1440px;height:900px;border:0;transform:scale(var(--s));transform-origin:0 0}
+.cmp:has(input[value=desk]:checked) .phones,.cmp:not(:has(input[value=desk]:checked)) .desks{display:none}
+.foot{padding:32px var(--pad) 48px;box-shadow:0 -1px 0 rgb(20 20 20/.14);color:rgb(20 20 20/.72);font-size:.9375rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="logo" href="index.html" aria-label="The Nobody Club, pick a door"><svg class="mk" viewBox="0 0 454 426" aria-hidden="true" focusable="false"><path fill="#141414" d="M0 0H127L322 209.6V0H454V426H339L124 170V426H0Z"/><path fill="#F5B700" fill-rule="evenodd" d="M343 69 454 1V346H343ZM360 82V346H429V47Z"/><path fill="#FAE8B8" d="M360 82 429 47V346H360Z"/><path fill="#F5B700" d="M343 346H433L339 426 302 381Z"/><g fill="#141414"><circle cx="397" cy="234" r="7"/><path d="M391 243H403L412 249L415 251L419 290L413 291L410 262L405 302L402 352H387L389 302L384 262L381 291L374 290L379 251L381 249ZM387 350H400L391 359H380Z"/></g></svg><span class="wm" translate="no"><span>The</span><span>Nobody</span><span>Club</span></span></a></header>
+<main id="main">
+<h1>Pick a door</h1>
+<p class="lede">Five themes for one landing page. Every page has the same words in the same order; only the theme changes.</p>
+<p class="note">Facts the club hasn’t confirmed yet show as <span class="ph">[placeholders]</span>. No form on any page sends anything.</p>
+<ul class="tiles">
+<li><a class="tile p-open-door" href="open-door.html"><b>Open Door</b> <span>The programme</span></a><p class="look">Dates hang in the margin, like a printed programme. A yellow highlighter marks every time.</p></li>
+<li><a class="tile p-after-hours" href="after-hours.html"><b>After Hours</b> <span>Late listings</span></a><p class="look">Ink listings in condensed capitals. Section headings stick to the top, shrink and turn yellow as you scroll.</p></li>
+<li><a class="tile p-cut-out" href="cut-out.html"><b>Cut-out</b> <span>The flyer wall</span></a><p class="look">Sheets of paper pasted up. Taking a Roulette seat tears your tab off the sheet.</p></li>
+<li><a class="tile p-frame-yellow" href="frame-yellow.html"><b>Frame Yellow</b> <span>The merch table</span></a><p class="look">A yellow ground and tickets with stubs. Joining prints your number on a wristband.</p></li>
+<li><a class="tile p-somebody" href="somebody.html"><b>Somebody <i aria-hidden="true">You</i></b> <span>The people index</span></a><p class="look">The Directory comes first. Type your name and your entry appears in the index.</p></li>
+</ul>
+<section class="cmp" aria-labelledby="cmp-h">
+<h2 id="cmp-h">Compare all five side by side</h2>
+<fieldset class="view"><legend>Show the pages at</legend>
+<label><input type="radio" name="view" value="phone" checked>Phone width, 390&nbsp;px</label>
+<label><input type="radio" name="view" value="desk">Desktop width, 1440&nbsp;px, scaled to fit</label>
+</fieldset>
+<p class="hint">Each page is live: scroll inside it, open Pick a door, try the poll.</p>
+<div class="frames">
+<div class="phones" role="region" aria-label="All five themes at phone width" tabindex="0">
+<figure><iframe src="open-door.html" title="Open Door, phone width" width="390" height="844" loading="lazy"></iframe><figcaption><a href="open-door.html">Open Door</a><span>The programme</span></figcaption></figure>
+<figure><iframe src="after-hours.html" title="After Hours, phone width" width="390" height="844" loading="lazy"></iframe><figcaption><a href="after-hours.html">After Hours</a><span>Late listings</span></figcaption></figure>
+<figure><iframe src="cut-out.html" title="Cut-out, phone width" width="390" height="844" loading="lazy"></iframe><figcaption><a href="cut-out.html">Cut-out</a><span>The flyer wall</span></figcaption></figure>
+<figure><iframe src="frame-yellow.html" title="Frame Yellow, phone width" width="390" height="844" loading="lazy"></iframe><figcaption><a href="frame-yellow.html">Frame Yellow</a><span>The merch table</span></figcaption></figure>
+<figure><iframe src="somebody.html" title="Somebody, phone width" width="390" height="844" loading="lazy"></iframe><figcaption><a href="somebody.html">Somebody</a><span>The people index</span></figcaption></figure>
+</div>
+<div class="desks">
+<figure><div class="desk"><iframe src="open-door.html" title="Open Door, desktop width" width="1440" height="900" loading="lazy"></iframe></div><figcaption><a href="open-door.html">Open Door</a><span>The programme</span></figcaption></figure>
+<figure><div class="desk"><iframe src="after-hours.html" title="After Hours, desktop width" width="1440" height="900" loading="lazy"></iframe></div><figcaption><a href="after-hours.html">After Hours</a><span>Late listings</span></figcaption></figure>
+<figure><div class="desk"><iframe src="cut-out.html" title="Cut-out, desktop width" width="1440" height="900" loading="lazy"></iframe></div><figcaption><a href="cut-out.html">Cut-out</a><span>The flyer wall</span></figcaption></figure>
+<figure><div class="desk"><iframe src="frame-yellow.html" title="Frame Yellow, desktop width" width="1440" height="900" loading="lazy"></iframe></div><figcaption><a href="frame-yellow.html">Frame Yellow</a><span>The merch table</span></figcaption></figure>
+<figure><div class="desk"><iframe src="somebody.html" title="Somebody, desktop width" width="1440" height="900" loading="lazy"></iframe></div><figcaption><a href="somebody.html">Somebody</a><span>The people index</span></figcaption></figure>
+</div>
+</div>
+</section>
+</main>
+<footer class="foot"><p>Mockups for The Nobody Club, Hyderabad. Every photo is a labelled placeholder taken from the shot list.</p></footer>
+<script>
+(()=>{const q=new URLSearchParams(location.search),r=document.querySelector('.view input[value=desk]');
+if(r&&q.get('view')==='desk')r.checked=true;
+document.querySelectorAll('.view input').forEach(i=>i.addEventListener('change',()=>{const u=new URL(location.href);if(i.value==='desk')u.searchParams.set('view','desk');else u.searchParams.delete('view');history.replaceState(null,'',u)}))})();
+(()=>{const d=document.querySelector('.desks');if(!d||!window.ResizeObserver)return;
+const set=()=>{const w=d.clientWidth;if(w)d.style.setProperty('--s',Math.min(1,w/1440).toFixed(4))};
+new ResizeObserver(set).observe(d);set()})();</script>
+</body>
+</html>
