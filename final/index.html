@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Nobody Club, Cut-out v2 mockup</title>
+<meta name="description" content="Hyderabad’s community for new and underground artists.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 454 426'%3E%3Cpath fill='%23141414' d='M0 0H127L322 209.6V0H454V426H339L124 170V426H0Z'/%3E%3Cpath fill='%23F5B700' d='M343 69 454 1V346H343Z'/%3E%3Cpath fill='%23FAE8B8' d='M360 82 429 47V346H360Z'/%3E%3Cpath fill='%23F5B700' d='M343 346H433L339 426 302 381Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.gstatic.com/s/archivo/v25/k3kQo8UDI-1M0wlSfdnoLg.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){var h=document.documentElement;h.classList.add('js');var q=new URLSearchParams(location.search);if(q.get('state')==='quiet')h.setAttribute('data-state','quiet');if(q.get('wall'))h.setAttribute('data-wall',q.get('wall'))})();</script>
+<style>
+@font-face{font-family:Archivo;font-style:normal;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(https://fonts.gstatic.com/s/archivo/v25/k3kQo8UDI-1M0wlSfdnoLg.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Atkinson Hyperlegible Next';font-style:normal;font-weight:400 700;font-display:swap;src:url(https://fonts.gstatic.com/s/atkinsonhyperlegiblenext/v7/NaPNcYPdHfdVxJw0IfIP0lvYFqijb-UxCtm5_wdGseiJn3o.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+::view-transition-group(root){animation-duration:200ms;animation-timing-function:cubic-bezier(.23,1,.32,1)}
+:root{--stage:#fff;--ink:#141414;--frame:#f5b700;--glow:#fae8b8;--eo:cubic-bezier(.23,1,.32,1);--pad:max(clamp(20px,4.5vw,64px),calc((100vw - 1392px)/2));--sp:clamp(18px,2.4vw,32px);--hdr:64px;--fd:Archivo,'Arial Narrow',Arial,sans-serif;--ft:'Atkinson Hyperlegible Next',system-ui,'Segoe UI',Roboto,sans-serif;--z-top:10;--z-bar:20;--z-toast:30;--wall:#ececec;--wall:color-mix(in oklab,var(--ink) 7%,var(--stage));--tap:rgb(245 183 0/.35)}
+*,::before,::after{box-sizing:border-box}
+html{color-scheme:light;scrollbar-gutter:stable;scroll-padding-top:calc(var(--hdr) + 16px);-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:var(--tap)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media (max-width:1023px){html{scroll-padding-bottom:calc(72px + env(safe-area-inset-bottom))}}
+body{margin:0;font:400 1.0625rem/1.55 var(--ft);overflow-x:clip;overflow-wrap:break-word;padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+@media (min-width:1024px){body{font-size:1.125rem;padding-bottom:0}}
+h1,h2,h3,p,ol,ul,figure,fieldset,legend{margin:0;padding:0;border:0}
+ol,ul{list-style:none}
+p,li,figcaption{text-wrap:pretty}
+.tb b,.ev-when,.nx-when{font-variant-numeric:tabular-nums}
+a,button,input,label,select,summary{touch-action:manipulation}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:.2em}
+svg{display:block}
+button,input,select{font:inherit;color:inherit;letter-spacing:inherit}
+.skip{position:absolute;left:8px;top:-80px;z-index:60;padding:12px 16px;background:var(--ink);color:var(--stage);font-weight:700}
+.skip:focus{top:8px}
+html:not([data-state=quiet]) .quiet-only,[data-state=quiet] .ev-only{display:none!important}
+.ok>*{display:none}
+.ok:target>*,.ok.on>*{display:block}
+.ok>:first-child{margin-top:16px}
+.ok>*+*{margin-top:8px}
+.js .pick-nojs,html:not(.js) button.pick{display:none}
+.logo{display:flex;align-items:center;gap:10px;min-height:48px;text-decoration:none}
+.mk{width:44px;height:41px;flex:none}
+.wm{display:grid;font:900 13px/.92 var(--fd);font-stretch:125%;text-transform:uppercase;letter-spacing:.01em}
+.nav{display:none}
+.nav a{display:flex;align-items:center;min-height:48px;padding:0 14px;font-weight:700;text-decoration:none}
+@media (hover:hover) and (pointer:fine){.nav a:hover{text-decoration:underline}.foot a:hover{color:var(--frame)}.tl:hover{text-decoration-thickness:4px}.chk label:hover span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}.dopt:not(:has(:checked)):hover{box-shadow:inset 0 0 0 2px rgb(20 20 20/.3)}.dbtn:hover{text-decoration:underline;text-underline-offset:.2em}}
+.err{display:block;font-size:.9375rem;font-weight:700}
+.pick,.bar a,.dbtn{transition:transform 120ms var(--eo)}
+.pick:active,.bar a:active,.dbtn:active{transform:scale(.97)}
+.btn[aria-disabled]:active{transform:none}
+@media (prefers-reduced-motion:reduce){.pick:active,.bar a:active,.dbtn:active{transform:none}}
+html:has(.dlg[open]){overflow:hidden}
+[aria-invalid=true]:not(:focus-visible){outline:2px solid currentColor;outline-offset:2px}
+.pick{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:auto;padding:0 16px;border:0;background:none;font-weight:700;text-decoration:none;cursor:pointer}
+@media (min-width:1024px){.nav{display:flex;margin-left:auto}.pick{margin-left:8px}}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.price{font-weight:700}
+.film{position:relative;cursor:pointer}
+.film input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.ft{display:grid;gap:4px;min-width:0}
+.tl{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.steps{padding-left:1.4em;list-style:decimal}
+.steps li+li{margin-top:4px}
+.fld{display:grid;gap:6px}
+.fld label,.ints legend{font-weight:700}
+.fld input,.fld select{width:100%;min-height:52px;padding:0 14px}
+.ints legend{margin-bottom:4px}
+.chk{display:flex;flex-wrap:wrap;gap:6px 18px}
+.chk label{display:inline-flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+.chk input{flex:none;width:22px;height:22px;margin:0}
+.jf{display:grid;gap:18px;max-width:34rem}
+.qr{display:none}
+.qrb{display:grid;place-items:center;aspect-ratio:1;max-width:220px;padding:16px;font-size:.875rem;text-align:center}
+.qr figcaption{margin-top:10px;font-size:.9375rem}
+@media (min-width:1024px){.qr{display:block}}
+.cols{display:grid;gap:28px;margin-top:48px}
+.cols p+p{margin-top:8px}
+.cols li{display:flex;align-items:center;min-height:44px}
+.cols li a{display:inline-flex;align-items:center;min-height:44px}
+@media (min-width:1024px){.cols{grid-template-columns:1.3fr 1fr 1fr;column-gap:56px}}
+.flogo{display:flex;align-items:center;gap:10px}
+.bar{position:fixed;inset:auto 0 0;z-index:var(--z-bar);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+.bar a{display:flex;align-items:center;justify-content:center;min-height:44px;font-weight:700;text-decoration:none}
+@media (min-width:1024px){.bar{display:none}}
+/* Pick a door: the same white sheet on every page */
+.dlg{width:min(100% - 24px,760px);max-height:calc(100dvh - 24px);overscroll-behavior:contain;padding:0;border:0;border-radius:8px;background:#fff;color:#141414;box-shadow:0 0 0 2px #141414;font-family:var(--ft)}
+.dlg::backdrop{background:rgb(20 20 20/.64);animation:dlg-fade 180ms ease}
+@media (prefers-reduced-motion:no-preference){.dlg[open]{animation:dlg-in 180ms var(--eo)}}
+@media (prefers-reduced-motion:reduce){.dlg[open]{animation:dlg-fade 120ms ease}}
+@keyframes dlg-in{from{opacity:0;transform:translateY(8px)}}
+@keyframes dlg-fade{from{opacity:0}}
+.dlg :focus-visible{outline:3px solid #141414;outline-offset:2px}
+.dlg form{padding:20px}
+.dlg legend{width:100%}
+.dlg h2{font:800 1.75rem/1.1 var(--fd);font-stretch:100%;letter-spacing:-.01em;text-transform:none;color:#141414}
+.dopts{display:grid;gap:6px;margin-top:14px}
+.dopt{position:relative;display:grid;grid-template-columns:76px minmax(0,1fr);column-gap:14px;align-items:center;padding:8px;border-radius:6px;cursor:pointer}
+.dopt input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.dopt:has(:checked){box-shadow:inset 0 0 0 3px #141414}
+.dopt:has(:focus-visible){outline:3px solid #141414;outline-offset:2px}
+.dopt .sw{grid-row:span 2}
+.dopt b{align-self:end;line-height:1.2}
+.dopt small{align-self:start;font-size:.875rem;line-height:1.35;color:rgb(20 20 20/.72)}
+.dopt em{display:block;font-style:normal;font-weight:700;color:#141414}
+.sw{position:relative;display:grid;place-items:center;height:64px;overflow:hidden;border-radius:4px;box-shadow:inset 0 0 0 1px rgb(20 20 20/.28);font-family:var(--fd);line-height:1}
+.sw>span{position:relative;z-index:1}
+.sw-open-door{background:#fff;color:#141414;font-size:28px;font-weight:700}
+.sw-open-door>span{padding:0 .08em;box-shadow:inset 0 -.34em 0 #f5b700}
+.sw-after-hours{background:#141414;color:#fff;font-size:32px;font-weight:800;font-stretch:62%;text-transform:uppercase}
+.sw-after-hours::after{content:"";position:absolute;right:8px;bottom:8px;width:20px;height:10px;border-radius:2px;background:#f5b700}
+.sw-cut-out{background:#fff;color:#141414;font-size:30px;font-weight:900;font-stretch:62%;text-transform:uppercase}
+.sw-cut-out::before{content:"";position:absolute;inset:9px 34% 16px 8px;background:#f5b700;transform:rotate(-5deg)}
+.sw-cut-out::after{content:"";position:absolute;inset:18px 8px 7px 52%;background:#141414;transform:rotate(4deg)}
+.sw-frame-yellow{background:#f5b700;color:#141414;font-size:22px;font-weight:900;font-stretch:125%}
+.sw-frame-yellow::after{content:"";position:absolute;left:0;right:0;bottom:9px;height:11px;background:#141414;clip-path:polygon(0 0,100% 0,calc(100% - 8px) 50%,100% 100%,0 100%)}
+.sw-somebody{background:#fff;color:#141414;font-size:34px;font-weight:600;font-stretch:87%;letter-spacing:-.03em}
+.sw-somebody::after{content:"";position:absolute;right:9px;top:9px;width:16px;height:16px;border-radius:50%;background:#f5b700;box-shadow:0 0 0 2px #141414}
+.dact{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.dbtn{min-height:48px;padding:0 20px;border:2px solid #141414;border-radius:6px;background:#141414;color:#fff;font-weight:700;cursor:pointer}
+.dbtn-2{background:#fff;color:#141414}
+.dnav{display:flex;flex-wrap:wrap;margin:14px 0 -8px -12px}
+.dnav a{display:flex;align-items:center;min-height:44px;padding:0 12px;font-weight:700;color:#141414}
+@media (min-width:640px){.dopts{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.dopt{grid-template-columns:none;align-content:start;row-gap:4px}.dopt .sw{grid-row:auto;height:auto;aspect-ratio:4/5}.dopt b{margin-top:4px}}
+/* Cut-out: the flyer wall. DIY flyers and the club's own A4 poster as the unit, Lamakaan's notice-board culture,
+   Keswick's programme covers, Workbook's uneven paste-up. Flat sheets of three stocks: no tape, shadows or grain. */
+body{background:var(--wall);color:var(--ink)}
+/* The wall is a neutral grey with no warm tint: the pack bans the cream and sand band (§6.2) and keeps white true white (§4.2).
+   The sheets stay white, yellow and ink. ?wall=white shows the plain white page. */
+[data-wall=white]{--wall:#fff}
+/* Header, docked labels and bottom bar are flat: white paper with an ink rule. No glass (§6.4). */
+.top,.bar{background:var(--stage)}
+.dock{background:var(--wall)}
+
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.mute,.cap,.count{color:rgb(20 20 20/.72)}
+.ph{padding:0 .14em;background:rgb(20 20 20/.1);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.slot{display:block;background:rgb(20 20 20/.1)}
+/* Poster type: condensed capitals for headlines, wide capitals for the small print */
+h1,h2,.nx-when,.ev-when,.f100-t,.tag,.acts li{font-family:var(--fd);font-weight:900;font-stretch:62%;text-transform:uppercase;line-height:.88}
+h3,.ft b,.pil,.rates,.tb b,.wm{font-family:var(--fd);font-weight:800;font-stretch:125%;text-transform:uppercase;line-height:1.1}
+h1{font-size:clamp(3.25rem,1.6rem + 6vw,6rem);text-wrap:balance}
+.ln{display:block;text-wrap:balance}
+h2{font-size:clamp(2.75rem,1.6rem + 4.4vw,5.5rem);text-wrap:balance}
+h3{font-size:1.0625rem}
+.lead{max-width:32ch;margin-top:14px;font-size:1.1875rem;font-weight:700;line-height:1.35}
+.copy{max-width:50ch;margin-top:10px}
+.cap{margin-top:8px;font-size:.9375rem}
+.count{margin-top:10px}
+.act{margin-top:20px}
+
+/* Stocks: yellow, white with an ink edge, and ink */
+.hs1,.wk>.bh,.hw,.cr{background:var(--frame);color:var(--ink)}
+.hs3,.ev-a,.rl>.bh,.stg,.watch,.foot{background:var(--ink);color:var(--stage)}
+.hs2,.hs4,.ev-b,.poll,.dr>.bh,.wear,.jf,.qr,.rates li{background:var(--stage);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+:is(.hs3,.ev-a,.rl>.bh,.stg,.watch,.foot) :is(.mute,.cap,.count){color:rgb(255 255 255/.72)}
+:is(.hs3,.ev-a,.rl>.bh,.stg,.watch,.foot) :is(.ph,.slot){background:rgb(255 255 255/.16)}
+:is(.hs3,.ev-a,.rl>.bh,.stg,.watch,.foot) :focus-visible{outline-color:var(--frame)}
+.sh,.wk>.bh,.ev,.rl>.bh,.poll,.hw,.dr>.bh,.wear,.watch,.jf,.qr,.stg,.cr{position:relative;transform:rotate(var(--tilt,0deg))}
+/* Sheets hang straight. Only four are turned, so the turn reads as a person pasting, not a filter:
+   the headline sheet, the Next Night ticket, How Roulette works and the Watch flyer. */
+.hero .hs1,.hero .hs3,.hw,.watch{--tilt:var(--r,0deg)}
+.sh,.wk>.bh,.ev,.rl>.bh,.poll,.hw,.dr>.bh,.wear,.watch,.jf,.qr{padding:var(--sp)}
+
+/* Header */
+.top{position:sticky;top:0;z-index:var(--z-top);display:flex;align-items:center;gap:8px;height:var(--hdr);padding:0 var(--pad);box-shadow:0 2px 0 var(--ink)}
+.pick{background:var(--ink);color:var(--stage)}
+
+/* Buttons: square, ink on paper, paper on ink */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:0;border-radius:0;background:var(--ink);color:var(--stage);font-weight:700;line-height:1.2;text-decoration:none;cursor:pointer;transition:transform 120ms var(--eo)}
+.btn-2,.btn[aria-disabled]{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+:is(.hs3,.ev-a,.stg,.watch) .btn{background:var(--stage);color:var(--ink)}
+:is(.hs3,.ev-a,.stg,.watch) .btn-2{background:transparent;color:var(--stage)}
+.btn:active,.tb:active{transform:scale(.97)}
+.tb{display:inline-flex;flex-wrap:wrap;align-items:stretch;min-height:48px;font-weight:700;text-decoration:none;transition:transform 120ms var(--eo)}
+.tb b{display:flex;flex-grow:1;align-items:center;min-height:44px;padding:0 12px;white-space:nowrap;background:var(--ink);color:var(--frame);font-size:.875rem}
+.tb b .ph{background:rgb(255 255 255/.16)}
+.tb>span{display:flex;flex-grow:1;align-items:center;min-height:44px;padding:0 14px;white-space:nowrap;box-shadow:inset 0 0 0 2px currentColor}
+:is(.hs3,.ev-a) .tb b{background:var(--frame);color:var(--ink)}
+:is(.hs3,.ev-a) .tb b .ph{background:rgb(20 20 20/.1)}
+@media (prefers-reduced-motion:reduce){.btn:active,.tb:active{transform:none}}
+
+/* Hero, round 5: one yellow sheet holds the whole headline again, as in the version the club liked, at most 6rem (§6.3).
+   The Next Night ticket is pasted over the sheet's right end. That end is kept free of words (padding-right), and the
+   headline is sized to the room left (container units), so the overlap is big and plain and every letter stays visible. */
+.hero{display:grid;padding:clamp(20px,4vw,56px) var(--pad) clamp(40px,6vw,80px)}
+.hero .hs1{--r:-.6deg;z-index:1;padding:24px 20px 28px;container-type:inline-size}
+#h1{font-size:clamp(3.25rem,1.6rem + 6vw,6rem)}
+.hside{display:contents}
+.hs2{z-index:2;width:88%;margin:-8px 0 0 auto;padding:14px 18px}
+.hs3{--r:1.2deg;z-index:1;margin-top:-26px;padding-top:calc(var(--sp) + 30px)}
+.hs4{z-index:0;margin-top:16px;padding:0;background:none;box-shadow:none}
+.hs4 .slot{aspect-ratio:1;box-shadow:inset 0 0 0 2px var(--ink)}
+.hs4 .cap{margin-top:6px}
+.lede{font-size:1.1875rem;font-weight:700;line-height:1.35}
+.nx-h{font-family:var(--ft);font-stretch:100%;font-weight:700;font-size:1.0625rem;line-height:1.3;letter-spacing:0;text-transform:none}
+.nx-when{margin-top:8px;font-size:clamp(2.75rem,2rem + 3vw,4.5rem)}
+.nx-t{margin-top:10px;font-weight:700;font-size:1.25rem}
+.nx-m{margin-top:4px}
+.next .act{margin-top:18px}
+.hs3 .nx-when{color:var(--frame)}
+.next .price{order:-1;font-size:1.25rem}
+.next.ev-only .act{margin:18px calc(var(--sp)*-1) calc(var(--sp)*-1);padding:16px var(--sp) var(--sp);border-top:2px dashed rgb(255 255 255/.72)}
+.next.quiet-only .nx-h{font-family:var(--fd);text-transform:uppercase;font-weight:900;font-stretch:62%;font-size:clamp(2.25rem,1.8rem + 2vw,3.5rem);line-height:.9;color:var(--stage)}
+@media (min-width:1024px){
+.hero{grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:auto 1fr;column-gap:24px;padding-top:56px}
+.hero .hs1{grid-column:1/span 11;grid-row:1;align-self:start;--r:-1deg;padding:40px calc(26% + 48px) 56px 40px}
+#h1{font-size:clamp(3.25rem,11.6cqi,6rem)}
+.hs2{grid-column:1/span 5;grid-row:2;align-self:start;width:auto;margin:-28px 0 0 24px}
+/* The ticket and the photo hang together: the photo is pasted under the ticket's lower left corner. */
+.hside{grid-column:9/span 4;grid-row:1/span 2;position:relative;z-index:3;display:flex;flex-direction:column}
+.hs3{z-index:2;margin:56px 0 0;padding-top:var(--sp);--r:1.6deg}
+.hs4{z-index:1;width:62%;margin:-24px 0 0 -18%}
+}
+
+/* Cinema 2, house lights down: while Movie Roulette fills the screen, its part of the wall goes dark, the way a cinema dims before the film. */
+.rl{transition:background-color 200ms ease,color 200ms ease}
+.rl.lights{background:var(--ink);color:var(--stage)}
+.rl.lights>.bh{box-shadow:inset 0 0 0 2px rgb(255 255 255/.4)}
+.dock{transition:background-color 380ms ease}
+.rl.lights>.dock{background:var(--ink)}
+@media (prefers-reduced-motion:reduce){.rl,.rl.lights,.dock{transition-duration:150ms}}
+/* Blocks are clusters of sheets */
+.blk{padding:clamp(40px,6vw,88px) var(--pad)}
+@media (min-width:1024px){.blk{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:start}.blk>*{grid-column:1/-1}}
+
+/* Docking label (from After Hours): the section's paper label sticks under the header,
+   straightens and turns yellow while docked. Browsers without scroll-state queries just keep it sticky. */
+.dock{position:sticky;top:var(--hdr);z-index:5;margin:0 calc(var(--pad)*-1) 12px;padding:10px var(--pad) 12px;font-size:clamp(2.5rem,1.6rem + 3vw,4rem);container-type:scroll-state}
+.dock>span{display:inline-block;padding:.14em .2em .02em;background:var(--stage);box-shadow:inset 0 0 0 2px var(--ink);transform:rotate(var(--dr,0deg));transform-origin:0 50%;transition:transform 200ms var(--eo),background-color 200ms var(--eo)}
+@container scroll-state(stuck:top){.dock>span{transform:scale(.8);background:var(--frame)}}
+@media (prefers-reduced-motion:reduce){.dock>span{transition:background-color 200ms var(--eo)}@container scroll-state(stuck:top){.dock>span{transform:none}}}
+@media (min-width:1024px){.blk>.dock{grid-row:1}}
+
+/* This week: paper tickets. After Hours order (date, picture, what, then the stub);
+   Frame Yellow stub behind a dashed tear line. Tilt kept under half a degree so the list reads as a list. */
+.wk>.bh{--r:.6deg}
+.evs{display:grid;gap:14px;margin-top:-6px}
+.ev{display:grid;grid-template-columns:72px minmax(0,1fr);gap:6px 16px;padding:18px}
+.ev-a{--r:-.4deg}.ev-b{--r:.3deg}
+.ev-ph{display:contents}
+.ev-ph .slot{grid-column:1;grid-row:1/span 2;aspect-ratio:2/3}
+.ev-when{grid-column:2;grid-row:1;font-size:clamp(1.75rem,1.4rem + 1.4vw,2.5rem)}
+.ev-a .ev-when{color:var(--frame)}
+.ev-main{grid-column:2;grid-row:2;display:grid;gap:4px;align-content:start}
+.ev-l{font-size:.9375rem}
+.ev-s{font-weight:700}
+.ev-ph .cap{grid-column:1/-1;grid-row:3;margin-top:6px}
+.ev-act{grid-column:1/-1;grid-row:4;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:14px -18px 0;padding:16px 18px 0;border-top:2px dashed currentColor}
+.ev .price{order:-1}
+.share{min-height:44px;padding:0 2px;border:0;background:none;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em;cursor:pointer}
+@media (hover:hover) and (pointer:fine){.share:hover{text-decoration-thickness:4px}}
+.toast{position:fixed;left:50%;bottom:calc(80px + env(safe-area-inset-bottom));z-index:var(--z-toast);max-width:calc(100% - 32px);margin:0;padding:12px 18px;background:var(--ink);color:var(--stage);font-weight:700;box-shadow:0 0 0 2px var(--stage);transform:translate(-50%,8px);opacity:0;pointer-events:none;transition:opacity 180ms ease,transform 180ms var(--eo)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (min-width:1024px){.toast{bottom:28px}}
+@media (prefers-reduced-motion:reduce){.toast,.toast.on{transform:translate(-50%,0)}}
+.more{margin-top:24px}
+@media (min-width:1024px){
+.wk>.bh{grid-column:1/span 6;grid-row:2;--r:-1deg}
+.wk>.evs{grid-column:1/-1;grid-row:3;margin-top:28px}
+.wk>.more{grid-column:9/span 4;grid-row:2;align-self:end;justify-self:end;margin:0}
+.ev{--stub:300px;grid-template-columns:150px 100px minmax(0,1fr) var(--stub);column-gap:24px;padding:22px 0 22px 22px;-webkit-mask:radial-gradient(circle 12px at calc(100% - var(--stub)) 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle 12px at calc(100% - var(--stub)) 100%,#0000 97%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle 12px at calc(100% - var(--stub)) 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle 12px at calc(100% - var(--stub)) 100%,#0000 97%,#000) bottom/100% 51% no-repeat}
+.ev-when{grid-column:1;grid-row:1/span 2;font-size:2.25rem}
+.ev-ph .slot{grid-column:2;grid-row:1/span 2}
+.ev-main{grid-column:3;grid-row:1}
+.ev-ph .cap{grid-column:3;grid-row:2}
+.ev-act{grid-column:4;grid-row:1/span 2;flex-direction:column;align-items:flex-start;justify-content:center;margin:-22px 0;padding:22px 24px;border-top:0;border-left:2px dashed currentColor}
+}
+
+/* Movie Roulette: a sheet of film slips that ends in six tear-off tabs, one per seat */
+.rl>.bh{--r:-.6deg;z-index:1}
+.poll{--r:.3deg;display:flex;flex-direction:column;margin-top:-6px;padding-bottom:0}
+.poll legend{margin-bottom:12px;font-weight:700;font-size:1.0625rem}
+.films{display:grid;gap:12px}
+.film{display:grid;grid-template-columns:60px minmax(0,1fr) 24px;gap:14px;align-items:start;padding:12px;background:var(--stage);box-shadow:inset 0 0 0 2px var(--ink);transform:rotate(var(--fr,0deg))}
+.film .art{aspect-ratio:2/3;background:rgb(20 20 20/.1)}
+.ft b{font-size:.9375rem}
+.film::after{content:"";width:24px;height:24px;margin-top:2px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--ink)}
+.film:has(:checked){background:var(--ink);color:var(--stage)}
+.film:has(:checked)::after{background:var(--frame);box-shadow:inset 0 0 0 5px var(--ink),0 0 0 2px var(--frame)}
+.film:has(:checked) .mute{color:rgb(255 255 255/.72)}
+.film:has(:checked) :is(.ph,.art){background:rgb(255 255 255/.16)}
+.film:has(:focus-visible){outline:3px solid var(--ink);outline-offset:4px}
+.poll>.cap,.shows{margin-top:12px}
+.take{margin-top:18px}
+.own{margin-top:12px}
+.poll>#seat-sent{order:9}
+.poll>.six{order:10;margin:24px calc(clamp(18px,2.4vw,32px)*-1) 0}
+.six{display:flex;flex-direction:column}
+.six figcaption{order:-1;padding:0 clamp(18px,2.4vw,32px) 10px;font-weight:700}
+.seats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));counter-reset:seat}
+.seats li{display:grid;place-items:center;height:64px;border-top:2px dashed var(--ink);border-left:2px dashed var(--ink);transform-origin:50% 0;counter-increment:seat}
+.seats li:first-child{border-left:0}
+.seats li::before,.seats .me span{font-family:var(--fd);text-transform:uppercase;white-space:nowrap}
+.seats li::before{content:"Seat " counter(seat);font-weight:800;font-stretch:62%;font-size:1rem}
+.seats .me::before{content:none}
+.seats .me span{font-weight:900;font-stretch:62%;font-size:1.25rem}
+.picked .seats .me{background:var(--frame)}
+.torn .seats .me{visibility:hidden}
+/* The torn tab comes back as your stub in the confirmation */
+#seat-sent.on{display:grid;grid-template-columns:56px minmax(0,1fr);gap:8px 16px;align-items:start;margin-top:18px}
+#seat-sent.on>*{margin:0}
+#seat-sent.on>.kept{display:grid;grid-row:span 2}
+.kept{place-items:center;height:64px;background:var(--frame);color:var(--ink);border-top:2px dashed var(--ink);transform:rotate(-3deg)}
+.kept b{font-family:var(--fd);font-weight:900;font-stretch:62%;font-size:1.25rem;text-transform:uppercase}
+.rl>.quiet-only{margin-top:16px}
+.hw{--r:-.8deg;margin-top:18px;padding-top:12px}
+.how .tl{font-weight:700}
+.steps{margin-top:4px}
+@media (min-width:1024px){
+.rl>.bh{grid-column:1/span 4;grid-row:2;margin:24px -16px 0 0;--r:-1.4deg;z-index:2}
+.poll{grid-column:5/span 8;grid-row:2/span 3;margin-top:0;--r:.5deg}
+.rl>.hw{grid-column:1/span 4;grid-row:3;margin-top:28px;--r:1.2deg}
+.rl>.quiet-only{grid-column:5/span 8;grid-row:2;align-self:center}
+}
+
+/* The Directory: the three rate stances as a plain list, empty slips waiting for people */
+.dr>.bh{--r:.5deg;z-index:1}
+.rt{margin-top:22px}
+.rates{display:grid;gap:10px;font-size:.875rem}
+.rates{font-family:var(--ft);font-stretch:100%;font-weight:700;font-size:1.0625rem;text-transform:none;line-height:1.4;gap:4px}
+.rates li{background:none;box-shadow:none}
+.rnote{margin-top:14px}
+.idx{margin-top:24px}
+.rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:300px}
+@media (min-width:640px){.rows{grid-template-columns:repeat(4,minmax(0,1fr));max-width:560px}}
+.row{display:grid;gap:8px;padding:10px;background:var(--stage);box-shadow:inset 0 0 0 2px rgb(20 20 20/.3);transform:rotate(var(--wr,0deg))}
+.row .no{font-family:var(--fd);font-weight:800;font-stretch:125%;font-size:.8125rem;line-height:1;text-transform:uppercase}
+.row .st{aspect-ratio:2/3;background:rgb(20 20 20/.1)}
+.row .nm,.row .mt{height:2px;background:rgb(20 20 20/.3)}
+.row .mt{width:60%}
+@media (min-width:1024px){
+.dr>.bh{grid-column:1/span 5;grid-row:2}
+.dr>.rt{grid-column:7/span 6;grid-row:2;margin-top:8px}
+.dr>.idx{grid-column:7/span 6;grid-row:3;margin-top:28px}
+.dr>.act{grid-column:1/span 5;grid-row:3;align-self:start;margin-top:28px}
+}
+
+/* The stage offer: one big ink poster with the acts set as a line-up */
+.stg{--r:-.4deg;margin:24px var(--pad);padding:clamp(24px,4vw,56px)}
+.stg h2{max-width:12ch}
+.stg .lead{max-width:40ch;font-weight:400}
+.acts{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-top:24px}
+.acts li{font-size:clamp(1.75rem,1.3rem + 1.6vw,2.75rem);line-height:.95}
+.acts li:not(:last-child)::after{content:","}
+.sph{margin-top:28px}
+.sph .slot{aspect-ratio:4/5;max-width:420px}
+@media (min-width:1024px){.stg{margin:32px calc(var(--pad) + 24px)}.stg>.bh,.stg>.acts,.stg>.act{grid-column:1/span 7}.stg>.sph{grid-column:9/span 4;grid-row:1/span 3;margin-top:0}}
+
+/* The crowd: a yellow poster with the founding hundred pasted on top */
+.cr{--r:.5deg;margin:24px var(--pad);padding:clamp(24px,4vw,56px)}
+.cr h2{max-width:13ch}
+.mem{margin-top:24px}
+.mslots{display:flex;gap:8px}
+.mslots span{width:40px;height:56px;box-shadow:inset 0 0 0 2px rgb(20 20 20/.4)}
+.f100{container-type:inline-size;max-width:34rem;margin-top:28px;padding:20px;background:var(--stage);box-shadow:inset 0 0 0 2px var(--ink)}
+.f100-t{font-size:clamp(2rem,1.5rem + 2vw,3rem)}
+.jersey{display:flex;gap:10px;margin-bottom:18px;font-family:var(--fd);font-weight:900;font-stretch:112%;font-size:clamp(2.5rem,18cqi,5.5rem);line-height:.86;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.jersey span{padding:.08em .1em 0;background:var(--frame)}
+.jersey span+span{background:var(--ink);color:var(--stage)}
+@media (min-width:1024px){.cr{margin:32px var(--pad)}.cr>.bh,.cr>.mem{grid-column:1/span 7}.cr>.f100{grid-column:8/span 5;grid-row:1/span 2;margin-top:0}}
+
+/* Wear it, Watch it: two flyers */
+.blk.ww{display:grid;gap:20px}
+.wear,.watch{display:grid;gap:14px}
+.wear{--r:-.6deg}.watch{--r:.5deg}
+.wear .slot{aspect-ratio:4/5}
+.watch .slot{aspect-ratio:16/9}
+.ww h2{font-size:clamp(2.5rem,1.8rem + 2.8vw,4rem)}
+@media (min-width:1024px){.ww>.wear{grid-column:2/span 4;--r:-1deg}.ww>.watch{grid-column:7/span 5;margin-top:64px;--r:.8deg}}
+
+/* Join: the application form, and a slip with the QR */
+.jn h2{max-width:13ch}
+.jf{--r:.3deg;margin-top:20px;grid-template-columns:minmax(0,1fr)}
+.fld input{border:2px solid var(--ink);border-radius:0;background:var(--stage)}
+.chk input{accent-color:var(--ink)}
+.chk{gap:8px}
+.chk label{padding:0 14px 0 10px;box-shadow:inset 0 0 0 2px var(--ink);transition:background-color 120ms ease}
+.chk label:has(:checked){background:var(--frame)}
+.chk label:has(:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
+.chk label:has(:focus-visible) input{outline:0}
+.wb{width:fit-content;max-width:100%;padding:16px 48px 16px 20px;background:var(--frame);color:var(--ink);font-family:var(--fd);font-weight:900;font-stretch:125%;font-size:clamp(1.25rem,.9rem + 1.8vw,2.25rem);line-height:1.05;text-transform:uppercase;clip-path:polygon(0 0,100% 0,calc(100% - 24px) 50%,100% 100%,0 100%);transform:rotate(-1deg)}
+.wb>span{display:block}
+.qr{padding:14px}
+.qrb{background:rgb(20 20 20/.06)}
+@media (min-width:1024px){.jn>.bh{grid-column:1/span 5}.jn>.jf{grid-column:6/span 7;grid-row:1/span 2;margin-top:0;--r:.6deg}.jn>.qr{grid-column:2/span 3;grid-row:2;margin-top:24px;--r:-2deg}}
+
+/* Footer */
+.foot{padding:clamp(64px,8vw,112px) var(--pad) 40px}
+.tag{max-width:12ch;margin-top:40px;font-size:clamp(3rem,1.6rem + 5.6vw,6rem)}
+.pil{margin-top:14px;color:var(--frame);font-family:var(--ft);font-stretch:100%;font-weight:700;font-size:1.125rem;text-transform:none}
+
+.bar{gap:4px;padding:6px 8px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -2px 0 var(--ink)}
+.bar a{position:relative;z-index:1;display:grid;justify-items:center;align-content:center;gap:4px;min-height:54px;font-size:.8125rem;line-height:1;color:rgb(20 20 20/.78);transition:color 160ms ease,transform 120ms var(--eo)}
+.bar a[aria-current]{color:var(--ink)}
+.bar a:last-child{background:var(--ink);color:var(--stage)}
+.bar a:last-child[aria-current]{background:transparent;color:var(--ink)}
+.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter}
+.ic .f,.ic .h{transition:fill 160ms ease}
+.bar a[aria-current] .ic .f{fill:currentColor}
+.bar a[aria-current] .ic .h{fill:var(--frame)}
+.bar a[aria-current] .ic path.h{stroke:var(--frame)}
+.bar a[aria-current] .ic g.h{stroke:none}
+.pill{position:absolute;z-index:0;top:6px;left:8px;width:calc((100% - 28px)/4);height:54px;background:var(--frame);box-shadow:inset 0 0 0 2px var(--ink);transform:translateX(calc(var(--i,0)*(100% + 4px)));opacity:0}
+.bar[data-on] .pill{opacity:1}
+
+.nav a[aria-current]{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:.3em;text-decoration-color:var(--ink)}
+
+/* Hover: every control answers the pointer (guidelines review) */
+@media (hover:hover) and (pointer:fine){.btn:not(.btn-2):not([aria-disabled]):hover,.pick:hover{background:var(--frame);color:var(--ink)}.btn-2:hover{background:var(--ink);color:var(--stage);box-shadow:none}:is(.hs3,.ev-a,.stg,.watch) .btn-2:hover{background:var(--stage);color:var(--ink)}.tb:hover>span{background:var(--ink);color:var(--stage)}:is(.hs3,.ev-a) .tb:hover>span{background:var(--stage);color:var(--ink)}.film:not(:has(:checked)):hover{--fr:0deg}}
+@media (prefers-reduced-motion:no-preference){.film,.ev{transition:transform 160ms ease}}
+@media (hover:hover) and (pointer:fine){.ev:hover{--r:0deg}}
+</style>
+</head>
+<body class="t-cut-out">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<a class="logo" href="./" aria-label="The Nobody Club, home"><svg class="mk" viewBox="0 0 454 426" aria-hidden="true" focusable="false"><path fill="#141414" d="M0 0H127L322 209.6V0H454V426H339L124 170V426H0Z"/><path fill="#F5B700" fill-rule="evenodd" d="M343 69 454 1V346H343ZM360 82V346H429V47Z"/><path fill="#FAE8B8" d="M360 82 429 47V346H360Z"/><path fill="#F5B700" d="M343 346H433L339 426 302 381Z"/><g fill="#141414"><circle cx="397" cy="234" r="7"/><path d="M391 243H403L412 249L415 251L419 290L413 291L410 262L405 302L402 352H387L389 302L384 262L381 291L374 290L379 251L381 249ZM387 350H400L391 359H380Z"/></g></svg><span class="wm" translate="no"><span>The</span><span>Nobody</span><span>Club</span></span></a>
+<nav class="nav" aria-label="Main"><a href="#nights">Nights</a><a href="#roulette">Roulette</a><a href="#directory">Directory</a><a href="#join">Join</a></nav>
+<button class="pick" type="button" aria-haspopup="dialog" aria-controls="doors">Pick a door</button>
+<a class="pick pick-nojs" href="../">Pick a door</a>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h1">
+<div class="sh hs1"><h1 id="h1"><span class="ln">Walk in as a nobody.</span> <span class="ln">Walk out as somebody.</span></h1></div>
+<div class="sh hs2"><p class="lede">Hyderabad’s community for new and underground artists.</p></div>
+<div class="hside"><div class="sh hs3"><section class="next ev-only" aria-labelledby="next-h">
+<h2 id="next-h" class="nx-h">Next Nobody Night</h2>
+<p class="nx-when"><span class="ph">[Day, date]</span></p>
+<p class="nx-t">Nobody Night <span class="ph">[type]</span></p>
+<p class="nx-m"><span class="ph">[start time]</span> at <span class="ph">[venue]</span>, <span class="ph">[area]</span>. In <span class="ph">[language]</span>.</p>
+<p class="act"><a class="tb" href="#nights"><b><span class="ph">[start time]</span></b><span>See the Night</span></a><span class="price"><span class="ph">[Free or price]</span></span></p>
+</section>
+<section class="next quiet-only" aria-labelledby="quiet-h">
+<h2 id="quiet-h" class="nx-h">We haven’t announced the next Nobody Night yet.</h2>
+<p class="nx-t">If you make things, the stage is free for you.</p>
+<p class="act"><a class="btn" href="#stage">Get on stage</a></p>
+</section></div>
+<div class="sh hs4"><figure class="hph"><div class="slot" data-placeholder="Stage, from the shot list: audience backs and silhouettes against a projector beam. Crop 1:1. Black and white, the beam kept bright."></div><figcaption class="cap"><span class="ph">[Photo: audience backs and silhouettes against a projector beam. Black and white.]</span></figcaption></figure></div></div>
+</section>
+
+<section class="blk wk" id="nights" aria-labelledby="nights-h">
+<h2 id="nights-h" class="dock"><span>This week</span></h2>
+<div class="bh"><p class="lead">Something is always happening in this city.</p><p class="copy">Our own live events, every Saturday evening. Comedy, open mics, screenings, theatre. In a room already booked and set up.</p></div>
+<div class="evs">
+<article class="ev ev-a ev-only">
+<p class="ev-when"><span class="ph">[Day, date]</span></p>
+<div class="ev-main"><h3 class="ev-t">Nobody Night <span class="ph">[type]</span></h3><p class="ev-m"><span class="ph">[start time]</span> at <span class="ph">[venue]</span>, <span class="ph">[area]</span>. In <span class="ph">[language]</span>.</p></div>
+<p class="ev-act"><a class="tb" href="#join"><b><span class="ph">[start time]</span></b><span>Get on the list</span></a><button class="share" type="button">Share</button><span class="price"><span class="ph">[Free or price]</span></span></p>
+<figure class="ev-ph"><div class="slot" data-placeholder="Doors, from the shot list: the venue’s door at night, lit from inside, shot straight on from a tripod. Crop 2:3. Black and white."></div><figcaption class="cap"><span class="ph">[Photo: the venue’s door at night, lit from inside, straight on.]</span></figcaption></figure>
+</article>
+<article class="ev ev-b">
+<p class="ev-when">Sun 13&nbsp;Dec</p>
+<div class="ev-main"><p class="ev-l"><span class="ph">[Label: Sponsored by The Nobody Club, not confirmed]</span></p><h3 class="ev-t">Katyayani &amp; Co.</h3><p class="ev-s">An English musical play</p><p class="ev-c mute">A Red Turtle Collective production. Written and directed by Osman Ghani.</p><p class="ev-m"><span class="ph">[start time]</span> at District&nbsp;150, Hyderabad. 1&nbsp;hour. Age&nbsp;8+. Drama and musical. In English.</p></div>
+<p class="ev-act"><a class="tb" href="https://in.bookmyshow.com/plays/katyayani-co/et85lrkc7z" rel="noopener"><b><span class="ph">[start time]</span></b><span>Book on BookMyShow</span></a><button class="share" type="button">Share</button><span class="price">₹499, paid on BookMyShow</span></p>
+<figure class="ev-ph"><div class="slot" data-placeholder="The Katyayani &amp; Co. poster, only once the club says the site can use it. Crop 2:3."></div><figcaption class="cap"><span class="ph">[Poster only once the club says the site can use it]</span></figcaption></figure>
+</article>
+</div>
+<p class="act more"><a class="btn btn-2" href="#nights">See every Night</a></p>
+</section>
+
+<section class="blk rl" id="roulette" aria-labelledby="rl-h">
+<h2 id="rl-h" class="dock"><span>Movie Roulette</span></h2>
+<div class="bh"><p class="lead">Watch a film with five strangers.</p><p class="copy">Pick a film. We match you with five strangers who picked the same one. Cafe afterwards.</p></div>
+<form id="poll" class="poll ev-only" action="#seat-sent" method="get">
+<fieldset><legend>This week’s poll</legend>
+<div class="films"><label class="film"><input type="radio" name="film" value="a" required><span class="art" data-placeholder="Key art for this film, from the distributor. Crop 2:3."></span><span class="ft"><b><span class="ph">[Film title]</span></b><span class="fm"><span class="ph">[year]</span>. <span class="ph">[minutes]</span> min. <span class="ph">[language]</span>. <span class="ph">[certificate]</span>. At <span class="ph">[cinema]</span>.</span><span class="fw mute"><span class="ph">[One honest line on why it is worth arguing about]</span></span></span></label><label class="film"><input type="radio" name="film" value="b"><span class="art" data-placeholder="Key art for this film, from the distributor. Crop 2:3."></span><span class="ft"><b><span class="ph">[Film title]</span></b><span class="fm"><span class="ph">[year]</span>. <span class="ph">[minutes]</span> min. <span class="ph">[language]</span>. <span class="ph">[certificate]</span>. At <span class="ph">[cinema]</span>.</span><span class="fw mute"><span class="ph">[One honest line on why it is worth arguing about]</span></span></span></label><label class="film"><input type="radio" name="film" value="c"><span class="art" data-placeholder="Key art for this film, from the distributor. Crop 2:3."></span><span class="ft"><b><span class="ph">[Film title]</span></b><span class="fm"><span class="ph">[year]</span>. <span class="ph">[minutes]</span> min. <span class="ph">[language]</span>. <span class="ph">[certificate]</span>. At <span class="ph">[cinema]</span>.</span><span class="fw mute"><span class="ph">[One honest line on why it is worth arguing about]</span></span></span></label></div>
+</fieldset>
+<p class="cap"><span class="ph">[Key art for each film, from the distributor.]</span></p>
+<p class="copy shows">Shows in <span class="ph">[time window]</span>. Cafe afterwards: <span class="ph">[cafe]</span>.</p>
+<figure class="six"><ol class="seats" aria-hidden="true"><li class="me"><span>You</span></li><li></li><li></li><li></li><li></li><li></li></ol><figcaption>You, plus five strangers</figcaption></figure>
+<p class="act take"><button class="btn" id="take" type="submit" aria-describedby="take-hint">Take the seat</button><span id="take-hint" class="mute">Pick a film first</span></p>
+<p class="copy mute own">You buy your own ticket. The arguing at the cafe afterwards is the actual product.</p>
+<div id="seat-sent" class="ok" role="status"><p class="kept" aria-hidden="true"><b>You</b></p><p>You’re in. We will text you before the show: the cinema, the time, the cafe and five first names.</p><p><span class="ph">[This mockup sends nothing yet.]</span></p></div>
+</form>
+<p class="copy quiet-only">This week’s poll has closed.</p>
+<div class="hw"><p class="how"><a class="tl" href="#roulette-how">How Roulette works</a></p>
+<ol id="roulette-how" class="steps"><li>Pick a film.</li><li>We match you with five strangers who picked the same one.</li><li>You buy your own ticket.</li><li>Cafe afterwards.</li></ol></div>
+</section>
+
+<section class="blk dr" id="directory" aria-labelledby="dr-h">
+<h2 id="dr-h" class="dock"><span>The Directory</span></h2>
+<div class="bh"><p class="lead">Whether you have done this for years or never.</p><p class="copy">Actors, comics, editors, writers, crew. No credits needed to list yourself.</p><p class="count"><span class="ph">[number]</span> people listed</p></div>
+<div class="rt"><ul class="rates"><li>Free, for the experience</li><li>Food and fuel</li><li>Paid, let us talk</li></ul>
+<p class="copy mute rnote">Put a rate if you charge one, or put free for the experience. Both are equally respected here.</p></div>
+<figure class="idx"><div class="rows" aria-hidden="true"><div class="row"><span class="st"></span><span class="nm"></span><span class="mt"></span><span class="no">No.&nbsp;___</span></div><div class="row"><span class="st"></span><span class="nm"></span><span class="mt"></span><span class="no">No.&nbsp;___</span></div><div class="row"><span class="st"></span><span class="nm"></span><span class="mt"></span></div><div class="row"><span class="st"></span><span class="nm"></span><span class="mt"></span><span class="no">No.&nbsp;___</span></div></div><figcaption class="cap"><span class="ph">[Real profiles go here: a still of their work first, then name, craft, area and rate stance.]</span> <span class="ph">[Members show their number under the name. Others show none.]</span></figcaption></figure>
+<p class="act"><a class="btn" href="#directory">Find people</a><a class="btn btn-2" href="#join">List yourself</a><span class="price">Free to list.</span></p>
+</section>
+
+<section class="blk stg" id="stage" aria-labelledby="st-h">
+<div class="bh"><h2 id="st-h">If you make things, the stage is free for you.</h2><p class="lead">No rent, no fee, no cut of anything. We handle the room, the sound and the setup. You tell your people, we tell ours, and together we fill it.</p></div>
+<ul class="acts"><li>Theatre groups</li><li>Stand up</li><li>Poets</li><li>Musicians</li><li>Rappers</li><li>Storytellers</li><li>Filmmakers screening work</li><li>Improv</li></ul>
+<p class="act"><a class="btn" href="#join">Get on stage</a></p>
+<figure class="sph"><div class="slot" data-placeholder="Stage, from the shot list: a performer mid-set under a single light, audience backs in silhouette. Crop 4:5. Black and white."></div><figcaption class="cap"><span class="ph">[Photo: a performer mid-set under a single light; audience backs in silhouette.]</span></figcaption></figure>
+</section>
+
+<section class="blk cr" id="crowd" aria-labelledby="cr-h">
+<div class="bh"><h2 id="cr-h">Come alone, or bring everyone you know.</h2><p class="copy">Most people turn up alone the first time and leave with a group.</p></div>
+<figure class="mem"><div class="mslots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div><figcaption class="cap"><span class="ph">[Real members appear here as they join, with their consent.]</span></figcaption></figure>
+<div class="f100"><p class="jersey" aria-hidden="true"><span>001</span><span>047</span></p><p class="f100-t">The first hundred members never pay for anything, ever.</p><p class="copy">Everyone gets a number: Nobody&nbsp;001, Nobody&nbsp;047. #001 is the founder.</p><p class="act"><a class="btn" href="#join">Join</a></p></div>
+</section>
+
+<section class="blk ww" aria-label="Wear and Watch">
+<div id="wear" class="wear"><figure><div class="slot" data-placeholder="Merch flat-lay, from the shot list: the black tee with the yellow arched NOBODY, on white, shot from above. Crop 4:5."></div><figcaption class="cap"><span class="ph">[Photo: the black tee with the yellow arched NOBODY, flat-lay on white, from above.]</span></figcaption></figure>
+<div class="wt"><h2>Wear it.</h2><p class="copy">Tees, posters, wristbands.</p><p class="copy mute">Order on Instagram or WhatsApp.</p><p class="act"><a class="btn btn-2" href="https://www.instagram.com/thenobodyclubhyd" rel="noopener">See the tees</a></p></div></div>
+<div id="watch" class="watch"><figure><div class="slot" data-placeholder="A still from the first member film, once there is one. Crop 16:9."></div><figcaption class="cap"><span class="ph">[the first member film, once there is one]</span></figcaption></figure>
+<div class="wt"><h2>Watch it.</h2><p class="copy">Original films by members.</p><p class="act"><a class="btn btn-2" href="#watch">Watch</a></p></div></div>
+</section>
+
+<section class="blk jn" id="join" aria-labelledby="jn-h">
+<div class="bh"><h2 id="jn-h">Nobody knows your name yet? You’re in.</h2><p class="lead">Scan it. Fill the form. That is the whole joining process.</p><p class="copy">Tell us what you would turn up for. That is all we will ever send. Takes two minutes.</p></div>
+<form id="join-form" class="jf" action="#join-sent" method="get">
+<p class="fld"><label for="jn-name">Name</label><input id="jn-name" type="text" autocomplete="name" spellcheck="false" required></p>
+<p class="fld"><label for="jn-wa">WhatsApp number</label><input id="jn-wa" type="tel" inputmode="tel" autocomplete="tel" required></p>
+<fieldset class="ints"><legend>Tell us what you would turn up for</legend><div class="chk"><label><input type="checkbox"><span>Films</span></label><label><input type="checkbox"><span>Plays</span></label><label><input type="checkbox"><span>Comedy</span></label><label><input type="checkbox"><span>Open mics</span></label><label><input type="checkbox"><span>Music</span></label><label><input type="checkbox"><span>Poetry</span></label><label><input type="checkbox"><span>Workshops</span></label></div></fieldset>
+<p class="act"><button class="btn" type="submit">Join</button><span class="price">Free for our first hundred members.</span></p>
+<div id="join-sent" class="ok" role="status"><p class="wb"><span>Nobody&nbsp;<span class="ph">[your number]</span></span></p><p><span class="ph">[This mockup sends nothing yet.]</span></p></div>
+</form>
+<figure class="qr"><div class="qrb" data-placeholder="QR code for the join page, generated from the real address."><span class="ph">[QR code for the join page, made from the real address once the club confirms the domain]</span></div><figcaption>Scan to open this form on your phone.</figcaption></figure>
+</section>
+</main>
+
+<footer class="foot">
+<p class="flogo" aria-hidden="true"><svg class="mk" viewBox="0 0 454 426" aria-hidden="true" focusable="false"><path fill="#FFFFFF" d="M0 0H127L322 209.6V0H454V426H339L124 170V426H0Z"/><path fill="#F5B700" fill-rule="evenodd" d="M343 69 454 1V346H343ZM360 82V346H429V47Z"/><path fill="#FAE8B8" d="M360 82 429 47V346H360Z"/><path fill="#F5B700" d="M343 346H433L339 426 302 381Z"/><g fill="#141414"><circle cx="397" cy="234" r="7"/><path d="M391 243H403L412 249L415 251L419 290L413 291L410 262L405 302L402 352H387L389 302L384 262L381 291L374 290L379 251L381 249ZM387 350H400L391 359H380Z"/></g></svg><span class="wm" translate="no"><span>The</span><span>Nobody</span><span>Club</span></span></p>
+<p class="tag"><span class="ln">Walk in as a nobody.</span> <span class="ln">Walk out as somebody.</span></p>
+<p class="pil">Wear it. Watch it. Live it. Get found.</p>
+<div class="cols">
+<div><p>Everyone here started as a nobody. Including the founder. No experience required. No contacts required.</p><p>No godfathers needed.</p><p>Nobody ever built a scene by hiding it.</p></div>
+<ul><li><a href="https://www.instagram.com/thenobodyclubhyd" rel="noopener">Instagram: @thenobodyclubhyd</a></li><li><span class="ph">[WhatsApp link]</span></li><li><a href="mailto:hello@thenobodyclub.com">hello@thenobodyclub.com</a></li></ul>
+<div class="mute"><p>The Nobody Club. Hyderabad, established 2026. Founded by nobody in particular.</p><p>Design: <span class="ph">[Design credit]</span>. Photography: <span class="ph">[Photography credits]</span>.</p></div>
+</div>
+</footer>
+
+<p id="toast" class="toast" role="status" aria-live="polite"></p>
+<nav class="bar" aria-label="Main"><span class="pill" aria-hidden="true"></span><a href="#nights"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="f" d="M3 6h18v3.5a2.5 2.5 0 0 0 0 5V18H3v-3.5a2.5 2.5 0 0 0 0-5Z"/><path class="h" d="M15 7v10" stroke-dasharray="2.5 2" stroke-linecap="butt" fill="none"/></svg><span>Nights</span></a><a href="#roulette"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle class="f" cx="12" cy="12" r="9"/><g class="h"><circle cx="12" cy="7" r="2"/><circle cx="16.3" cy="9.5" r="2"/><circle cx="16.3" cy="14.5" r="2"/><circle cx="12" cy="17" r="2"/><circle cx="7.7" cy="14.5" r="2"/><circle cx="7.7" cy="9.5" r="2"/></g></svg><span>Roulette</span></a><a href="#directory"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle class="f" cx="9" cy="8" r="3"/><path class="f" d="M3 20v-1.5A4.5 4.5 0 0 1 7.5 14h3a4.5 4.5 0 0 1 4.5 4.5V20Z"/><path d="M16 5.5a2.6 2.6 0 0 1 0 5.2M17.5 14a3.8 3.8 0 0 1 3.5 3.8V20"/></svg><span>Directory</span></a><a href="#join"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 21h20M6 21V3h12v18"/><path class="f" d="M6 3l7 2.5V21H6Z"/><path class="h" d="M10.5 12.5v1.5" stroke-width="1.5"/></svg><span>Join</span></a></nav>
+
+<dialog id="doors" class="dlg" aria-labelledby="doors-h">
+<form method="dialog">
+<fieldset><legend><h2 id="doors-h">Pick a door</h2></legend>
+<div class="dopts"><label class="dopt"><input type="radio" name="door" value="open-door.html"><span class="sw sw-open-door" aria-hidden="true"><span>Aa</span></span><b>Open Door</b><small>The programme</small></label><label class="dopt"><input type="radio" name="door" value="after-hours.html"><span class="sw sw-after-hours" aria-hidden="true"><span>Aa</span></span><b>After Hours</b><small>Late listings</small></label><label class="dopt"><input type="radio" name="door" value="cut-out-v2.html" checked autofocus data-here><span class="sw sw-cut-out" aria-hidden="true"><span>Aa</span></span><b>Cut-out</b><small>The flyer wall, v2<em>You are here</em></small></label><label class="dopt"><input type="radio" name="door" value="frame-yellow.html"><span class="sw sw-frame-yellow" aria-hidden="true"><span>001</span></span><b>Frame Yellow</b><small>The merch table</small></label><label class="dopt"><input type="radio" name="door" value="somebody.html"><span class="sw sw-somebody" aria-hidden="true"><span>Aa</span></span><b>Somebody</b><small>The people index</small></label></div>
+</fieldset>
+<p class="dact"><button class="dbtn" value="go">Open this door</button><button class="dbtn dbtn-2" value="close" formnovalidate>Close</button></p>
+<nav class="dnav" aria-label="On this page"><a href="#nights">Nights</a><a href="#roulette">Roulette</a><a href="#directory">Directory</a><a href="#stage">Stage</a><a href="#join">Join</a><a href="#wear">Wear</a><a href="#watch">Watch</a></nav>
+</form>
+</dialog>
+
+<script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)');
+const say=n=>document.dispatchEvent(new CustomEvent(n));
+/* iOS Safari shows :active only when the page listens for touches. */
+document.addEventListener('touchstart',()=>{},{passive:true});
+/* Pick a door: a native dialog holding the five themes as a radio group. */
+const dlg=$('#doors'),pick=$('button.pick');
+if(dlg&&pick&&dlg.showModal){
+pick.addEventListener('click',()=>{$('[data-here]',dlg).checked=true;dlg.returnValue='';dlg.showModal()});
+dlg.addEventListener('close',()=>{if(dlg.returnValue!=='go')return;const v=$('input[name=door]:checked',dlg);if(!v)return;const u=new URL(v.value,location.href);if(u.pathname===location.pathname)return;u.search=location.search;location.href=u.href});
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+$$('.dnav a',dlg).forEach(a=>a.addEventListener('click',()=>dlg.close()))}
+/* Movie Roulette: Take the seat waits for a pick, and says so. */
+const poll=$('#poll');
+if(poll){const take=$('#take'),hint=$('#take-hint');poll.noValidate=true;take.setAttribute('aria-disabled','true');
+poll.addEventListener('change',()=>{take.removeAttribute('aria-disabled');take.removeAttribute('aria-describedby');hint.hidden=true;poll.classList.add('picked')});
+poll.addEventListener('submit',e=>{e.preventDefault();if(take.hasAttribute('aria-disabled')){$('input',poll).focus();return}if(poll.classList.contains('sent'))return;poll.classList.add('sent');$('#seat-sent').classList.add('on');say('nc:seat')})}
+/* Forms: a missing field says so under itself, in the browser's own words, and takes focus. */
+$$('form.jf').forEach(f=>{let lead=null;
+f.addEventListener('invalid',e=>{const el=e.target;e.preventDefault();let m=document.getElementById(el.id+'-err');if(!m){m=document.createElement('span');m.id=el.id+'-err';m.className='err';el.after(m);el.setAttribute('aria-describedby',m.id)}m.textContent=el.validationMessage;el.setAttribute('aria-invalid','true');if(!lead){lead=el;el.focus();setTimeout(()=>{lead=null})}},true);
+f.addEventListener('input',e=>{const el=e.target;if(el.hasAttribute('aria-invalid')&&el.checkValidity()){el.removeAttribute('aria-invalid');const m=document.getElementById(el.id+'-err');if(m)m.textContent=''}})});
+/* Join: honest about being a mockup. */
+const jf=$('#join-form');if(jf)jf.addEventListener('submit',e=>{e.preventDefault();const s=$('#join-sent'),again=s.classList.contains('on');s.classList.add('on');if(!again)say('nc:join')});
+/* Cut-out: taking the seat tears your tab off the sheet, in three frames. */
+document.addEventListener('nc:seat',()=>{const me=$('.seats .me');if(!me)return;
+if(RM.matches){me.animate([{opacity:1},{opacity:0}],{duration:160,easing:'ease'}).finished.then(()=>poll.classList.add('torn'),()=>poll.classList.add('torn'));return}
+me.animate([{transform:'none'},{transform:'translate(1px,3px) rotate(4deg)',offset:.34},{transform:'translate(4px,14px) rotate(9deg)',offset:.67},{transform:'translate(8px,52px) rotate(16deg)',opacity:0}],{duration:250,easing:'steps(3,end)'}).finished.then(()=>poll.classList.add('torn'),()=>poll.classList.add('torn'))});
+/* v2: the torn tab lands in your hand as the stub in the confirmation. */
+document.addEventListener('nc:seat',()=>{const k=$('#seat-sent .kept');if(!k)return;
+if(RM.matches){k.animate([{opacity:0},{opacity:1}],{duration:200,easing:'ease'});return}
+k.animate([{opacity:0,transform:'translateY(-14px) rotate(10deg)'},{opacity:1,transform:'rotate(-3deg)'}],{duration:220,delay:250,easing:'cubic-bezier(.23,1,.32,1)',fill:'backwards'})});
+/* v2 (from Frame Yellow): after Join, the wristband prints your number in eight steps, then settles with one small snap. */
+document.addEventListener('nc:join',()=>{const wb=$('.wb');if(!wb)return;if(RM.matches){wb.animate([{opacity:0},{opacity:1}],{duration:200,easing:'ease'});return}
+wb.firstElementChild.animate([{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0 0 0)'}],{duration:640,easing:'steps(8,end)',fill:'backwards'}).finished.then(()=>wb.animate([{transform:'rotate(-1deg) scale(1)'},{transform:'rotate(-1deg) scale(1.02)',offset:.4},{transform:'rotate(-1deg) scale(1)'}],{duration:160,easing:'cubic-bezier(.23,1,.32,1)'}),()=>{})});
+/* Share a Night: the phone's share sheet, or copy the link and say so. */
+const toastEl=$('#toast');let tt;const toast=m=>{if(!toastEl)return;toastEl.textContent=m;toastEl.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toastEl.classList.remove('on'),3200)};
+$$('.share').forEach(b=>b.addEventListener('click',async()=>{const t=b.closest('.ev').querySelector('.ev-t').textContent.replace(/\s+/g,' ').trim(),url=location.href.split('#')[0]+'#nights';
+if(navigator.share){try{await navigator.share({title:t,url})}catch(e){}return}
+try{await navigator.clipboard.writeText(url);toast('Link copied.')}catch(e){toast('Could not copy. The link is in the address bar.')}}));
+/* First visit this session: the hero sheets drop onto the wall one after another, in three stepped frames like stop motion.
+   Nothing is hidden: no opacity, transforms only. */
+let fresh=false;try{fresh=!sessionStorage.getItem('nc-pasted');sessionStorage.setItem('nc-pasted','1')}catch(e){}
+if(fresh&&!RM.matches){const paste=()=>$$('.hero .hs1,.hero .hs3,.hero .hs2,.hero .hs4').forEach((el,i)=>el.animate([{translate:'0 -14px',rotate:'2deg'},{translate:'0 0',rotate:'0deg'}],{duration:250,delay:i*120,easing:'steps(3,end)',fill:'backwards'}));(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>requestAnimationFrame(paste))}
+/* v2: the bottom bar and top nav light the section you are in. */
+const tabs=$$('.bar a,.nav a'),secs=$$('main>section'),barEl=$('.bar'),barLinks=$$('.bar a'),pill=$('.bar .pill');
+const movePill=()=>{if(!barEl||!pill)return;const i=barLinks.findIndex(a=>a.hasAttribute('aria-current'));if(i<0){barEl.removeAttribute('data-on');return}pill.style.setProperty('--i',i);barEl.setAttribute('data-on','')};
+/* House lights: Roulette's wall goes dark while the section holds the middle of the screen. */
+const rlSec=$('#roulette');if(rlSec&&'IntersectionObserver' in window)new IntersectionObserver(es=>es.forEach(e=>rlSec.classList.toggle('lights',e.isIntersecting)),{rootMargin:'-42% 0px -42% 0px'}).observe(rlSec);
+if('IntersectionObserver' in window&&secs.length){const io=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;tabs.forEach(a=>{if(e.target.id&&a.hash==='#'+e.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});movePill()})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(x=>io.observe(x))}
+})();</script>
+</body>
+</html>
